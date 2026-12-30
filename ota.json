@@ -1,0 +1,11 @@
+{
+  "app": "p4-app",
+  "versionCode": 363,
+  "versionName": "0.24.6",
+  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.24.6/P4-0.24.6.apk",
+  "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/P4-app.apk",
+  "sha256": "7b6d9907845b00a26e24dea4a8f1dc6a90456388bd5b0a21f37efa5605c6774a",
+  "size": 18674131,
+  "published": "2026-12-30",
+  "notes": "Atualizacao 0.24.6"
+}
