@@ -1,11 +1,11 @@
 {
   "app": "p4-app",
-  "versionCode": 364,
-  "versionName": "0.25.0",
-  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.0/P4-0.25.0.apk",
+  "versionCode": 365,
+  "versionName": "0.25.1",
+  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.1/P4-0.25.1.apk",
   "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/P4-app.apk",
-  "sha256": "307f0c14d6dd18a1e570532fdefec1e9e57e0ccdac1df97858a4a05046eb9420",
+  "sha256": "f8a2b3f56fbdf802000272011efbd4a7ceddfa7ee3b0010e10e4664bbdec929e",
   "size": 18678227,
   "published": "2026-12-30",
-  "notes": "Atualizacao 0.25.0: login por biometria e atualizacao automatica"
+  "notes": "Atualizacao 0.25.1: correcao do login por biometria"
 }
