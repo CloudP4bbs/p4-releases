@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 384,
-  "versionName": "0.30.1",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.30.1.apk",
+  "versionCode": 385,
+  "versionName": "0.31.0",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.0.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "5dcb35ec19e124b76e8e23a40adaee7232b7e2b80d88ebd2c7ba6b12640aaa66",
+  "sha256": "ddc6aa7ee6a9073e9334531159f7a83c727d5ca56d48f3c50097e61e257f095a",
   "size": 18903507,
   "published": "2026-12-31",
-  "notes": "Atualizacao 0.30.1: logs em dpaste + aviso ntfy, sem hospedagem propria"
+  "notes": "Atualizacao 0.31.0: logs privados no Supabase (consulta autenticada)"
 }
