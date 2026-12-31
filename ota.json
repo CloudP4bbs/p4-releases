@@ -1,11 +1,11 @@
 {
   "app": "p4-app",
-  "versionCode": 368,
-  "versionName": "0.25.4",
-  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.4/P4-0.25.4.apk",
+  "versionCode": 369,
+  "versionName": "0.25.5",
+  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.5/P4-0.25.5.apk",
   "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/P4-app.apk",
-  "sha256": "dff3ce31d371912d0200894f460cf0ec55079dd6564674a71c402f37978dba9f",
+  "sha256": "0f7ba437109a3a13bf248df67d9318b8cfa6c7135516458873522bf0467f66e9",
   "size": 18682323,
   "published": "2026-12-30",
-  "notes": "Atualizacao 0.25.4: mensagem no login biometrico e correcoes de NPE/construtor do log"
+  "notes": "Atualizacao 0.25.5: URL do OTA criptografada no APK"
 }
