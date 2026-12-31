@@ -1,11 +1,11 @@
 {
   "app": "p4-app",
-  "versionCode": 374,
-  "versionName": "0.26.0",
-  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.26.0/P4-0.26.0.apk",
+  "versionCode": 375,
+  "versionName": "0.26.1",
+  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.26.1/P4-0.26.1.apk",
   "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/P4-app.apk",
-  "sha256": "b4d46f16106c45324d7b5bfd81a7d9c74a228b5755876cad40a1c0df4d1eb652",
+  "sha256": "4ab5f45eeec540c2f02464ce1a651b8d45e70e89baa8c760d4eb995ceb978c4e",
   "size": 18932179,
   "published": "2026-12-30",
-  "notes": "Atualizacao 0.26.0: botao 48h no periodo da guarnicao e historico dos ultimos membros da equipe"
+  "notes": "Atualizacao 0.26.1: equipe do servidor CADG, favorita, efetivo logado e 48h com hora ajustavel"
 }
