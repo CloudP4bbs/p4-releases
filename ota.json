@@ -1,11 +1,11 @@
 {
   "app": "p4-app",
-  "versionCode": 367,
-  "versionName": "0.25.3",
-  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.3/P4-0.25.3.apk",
+  "versionCode": 368,
+  "versionName": "0.25.4",
+  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.4/P4-0.25.4.apk",
   "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/P4-app.apk",
-  "sha256": "865b9afb54d4692b0445c561b5f5a05cce22ddb078cbbd98a8e51bc57ecbe4af",
+  "sha256": "dff3ce31d371912d0200894f460cf0ec55079dd6564674a71c402f37978dba9f",
   "size": 18682323,
   "published": "2026-12-30",
-  "notes": "Atualizacao 0.25.3: login biometrico usa o mesmo fluxo do botao de login"
+  "notes": "Atualizacao 0.25.4: mensagem no login biometrico e correcoes de NPE/construtor do log"
 }
