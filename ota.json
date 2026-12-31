@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 381,
-  "versionName": "0.28.1",
-  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.28.1/CAOS-0.28.1.apk",
-  "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/CAOS-app.apk",
-  "sha256": "be9ed02b3cc469b227f5755b56475af58f37bde35a70c148575507f80e39e496",
+  "versionCode": 382,
+  "versionName": "0.29.0",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.29.0.apk",
+  "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
+  "sha256": "66091723f797d60a97c435ccee9c42ae7a2a8f269d17955386c7b5c851c69af4",
   "size": 18903507,
-  "published": "2026-12-30",
-  "notes": "Atualizacao 0.28.1: remove logo do MS da barra superior"
+  "published": "2026-12-31",
+  "notes": "Atualizacao 0.29.0: OTA no novo canal CAOS"
 }
