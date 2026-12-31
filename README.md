@@ -1,11 +1,11 @@
-# P4 Releases
+# CAOS Releases
 
-Canal publico de releases e atualizacoes dos aplicativos P4.
+Canal publico de releases e atualizacoes do aplicativo CAOS.
 
-## Aplicativo P4 (0.26.3)
+## Aplicativo CAOS (0.27.0)
 
-- APK da versao: [P4-0.26.3.apk](https://github.com/CloudP4bbs/p4-releases/releases/download/v0.26.3/P4-0.26.3.apk)
-- APK sempre na versao mais recente: [P4-app.apk](https://github.com/CloudP4bbs/p4-releases/releases/latest/download/P4-app.apk)
+- APK da versao: [CAOS-0.27.0.apk](https://github.com/CloudP4bbs/p4-releases/releases/download/v0.27.0/CAOS-0.27.0.apk)
+- APK sempre na versao mais recente: [CAOS-app.apk](https://github.com/CloudP4bbs/p4-releases/releases/latest/download/CAOS-app.apk)
 - Manifesto de atualizacao: [ota.json](https://raw.githubusercontent.com/CloudP4bbs/p4-releases/main/ota.json)
 
-SHA-256 do APK 0.26.3: `7492a38e12a65bd44d56883eea6ac17dbc8db02bfdee394b5940af063cd0966a`
+SHA-256 do APK 0.27.0: `30decbf14f74e4f701f902009be782c38f5999328793ef1085e749e51acbb578`
