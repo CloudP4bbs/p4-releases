@@ -1,11 +1,11 @@
 {
   "app": "p4-app",
-  "versionCode": 369,
-  "versionName": "0.25.5",
-  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.5/P4-0.25.5.apk",
+  "versionCode": 370,
+  "versionName": "0.25.6",
+  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.6/P4-0.25.6.apk",
   "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/P4-app.apk",
-  "sha256": "0f7ba437109a3a13bf248df67d9318b8cfa6c7135516458873522bf0467f66e9",
+  "sha256": "5646b9473e003c430380bc2f336357da70150ad00c504b9c375abf583c23e154",
   "size": 18682323,
   "published": "2026-12-30",
-  "notes": "Atualizacao 0.25.5: URL do OTA criptografada no APK"
+  "notes": "Atualizacao 0.25.6: remove atraso da tela de carregamento"
 }
