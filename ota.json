@@ -1,11 +1,11 @@
 {
   "app": "p4-app",
-  "versionCode": 373,
-  "versionName": "0.25.9",
-  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.9/P4-0.25.9.apk",
+  "versionCode": 374,
+  "versionName": "0.26.0",
+  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.26.0/P4-0.26.0.apk",
   "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/P4-app.apk",
-  "sha256": "b2c16690402cca60e8cbe5e39588570d6a223ee3e5eb5d8f70bd8540e7abe318",
-  "size": 18682323,
+  "sha256": "b4d46f16106c45324d7b5bfd81a7d9c74a228b5755876cad40a1c0df4d1eb652",
+  "size": 18932179,
   "published": "2026-12-30",
-  "notes": "Atualizacao 0.25.9: remove auditorias nativas; mantem envio de logs tecnicos ao HostUno"
+  "notes": "Atualizacao 0.26.0: botao 48h no periodo da guarnicao e historico dos ultimos membros da equipe"
 }
