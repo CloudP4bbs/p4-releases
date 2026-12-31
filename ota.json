@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 382,
-  "versionName": "0.29.0",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.29.0.apk",
+  "versionCode": 383,
+  "versionName": "0.30.0",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.30.0.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "66091723f797d60a97c435ccee9c42ae7a2a8f269d17955386c7b5c851c69af4",
-  "size": 18903507,
+  "sha256": "51befc22bac1c4ea12d82e46ae10fae4726d8099191cba9b0ec0934767c15be8",
+  "size": 18899411,
   "published": "2026-12-31",
-  "notes": "Atualizacao 0.29.0: OTA no novo canal CAOS"
+  "notes": "Atualizacao 0.30.0: logs fora da hospedagem antiga (ntfy)"
 }
