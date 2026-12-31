@@ -1,11 +1,11 @@
 {
   "app": "p4-app",
-  "versionCode": 376,
-  "versionName": "0.26.2",
-  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.26.2/P4-0.26.2.apk",
+  "versionCode": 377,
+  "versionName": "0.26.3",
+  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.26.3/P4-0.26.3.apk",
   "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/P4-app.apk",
-  "sha256": "1311e47cbfe8802949822b55b282d9554eaf3e03bf60d92bd9d20c11b01afebf",
+  "sha256": "7492a38e12a65bd44d56883eea6ac17dbc8db02bfdee394b5940af063cd0966a",
   "size": 18932179,
   "published": "2026-12-30",
-  "notes": "Atualizacao 0.26.2: corrige botao 48h que nao respondia"
+  "notes": "Atualizacao 0.26.3: corrige de vez o clique do botao 48h"
 }
