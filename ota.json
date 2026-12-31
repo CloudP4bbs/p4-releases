@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 379,
-  "versionName": "0.27.1",
-  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.27.1/CAOS-0.27.1.apk",
+  "versionCode": 380,
+  "versionName": "0.28.0",
+  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.28.0/CAOS-0.28.0.apk",
   "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/CAOS-app.apk",
-  "sha256": "df1b211f12084512e987f8f26c7fafaf9f75adbb3f8b683c5948de28a167403c",
-  "size": 18993619,
+  "sha256": "b56af265adea1a6e4f8e322107ab9e8e2f53afcfa4b01f697b03cea30c99de54",
+  "size": 18997715,
   "published": "2026-12-30",
-  "notes": "Atualizacao 0.27.1: corrige logo antigo em todas as densidades"
+  "notes": "Atualizacao 0.28.0: resumo do plantao na tela inicial, ultimas consultas e correcoes"
 }
