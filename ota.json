@@ -1,11 +1,11 @@
 {
   "app": "p4-app",
-  "versionCode": 371,
-  "versionName": "0.25.7",
-  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.7/P4-0.25.7.apk",
+  "versionCode": 372,
+  "versionName": "0.25.8",
+  "apkUrl": "https://github.com/CloudP4bbs/p4-releases/releases/download/v0.25.8/P4-0.25.8.apk",
   "apkLatestUrl": "https://github.com/CloudP4bbs/p4-releases/releases/latest/download/P4-app.apk",
-  "sha256": "a8bfe65bc347f56d1f11ae56eb0f953ce56802cd6e476bedbcd7cfcc9fd55922",
-  "size": 18682323,
+  "sha256": "e60ad4c8af72573d13ec555ec3022cea774e1a7e9f6aa5b80cbe307bb7f9eda8",
+  "size": 18678227,
   "published": "2026-12-30",
-  "notes": "Atualizacao 0.25.7: corrige descriptografia da URL do OTA"
+  "notes": "Atualizacao 0.25.8: remove envio de logs para o HostUno"
 }
