@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 393,
-  "versionName": "0.31.8",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.8.apk",
+  "versionCode": 395,
+  "versionName": "0.32.0",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.32.0.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "aa4891bfe682e39c6fd4c06994fffabd85540914dac67154b25304d894c02ebf",
+  "sha256": "b5bc4f30825bba5297bfa4289f41a8ce66a762cf41a1776f32b778c1d000f076",
   "size": 18903507,
   "published": "2027-01-01",
-  "notes": "Atualizacao 0.31.8: corrige VerifyError do dialogo de consulta (aplicarPendenteIndividuo)"
+  "notes": "Atualizacao 0.32.0: botao MAPA na abordagem, preenche logradouro/numero/UF/municipio/coordenadas/referencia"
 }
