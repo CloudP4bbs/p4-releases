@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 390,
-  "versionName": "0.31.5",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.5.apk",
+  "versionCode": 391,
+  "versionName": "0.31.6",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.6.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "b1d0117b5aed774ad8a69d67f90b9d334a9ef90cdf74ed73719005f5366ba5f3",
+  "sha256": "eeefb9c4f11210478d7fbaaa576884db5b7d6c8eebace3b7a6c664b99ce83715",
   "size": 18903507,
   "published": "2027-01-01",
-  "notes": "Atualizacao 0.31.5: rotacao do log no append (apos storage pronto)"
+  "notes": "Atualizacao 0.31.6: compartilhar log mostra somente desde o ultimo APP_START"
 }
