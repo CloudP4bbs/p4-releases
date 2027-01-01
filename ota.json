@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 385,
-  "versionName": "0.31.0",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.0.apk",
+  "versionCode": 386,
+  "versionName": "0.31.1",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.1.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "ddc6aa7ee6a9073e9334531159f7a83c727d5ca56d48f3c50097e61e257f095a",
+  "sha256": "73cbad776d5c980c8ae0b51f00be1a3b3f376d02a35dffa25fca90c1ab2ba584",
   "size": 18903507,
-  "published": "2026-12-31",
-  "notes": "Atualizacao 0.31.0: logs privados no Supabase (consulta autenticada)"
+  "published": "2027-01-01",
+  "notes": "Atualizacao 0.31.1: backoff e logs limpos para falhas do gateway 7011"
 }
