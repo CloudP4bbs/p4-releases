@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 391,
-  "versionName": "0.31.6",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.6.apk",
+  "versionCode": 393,
+  "versionName": "0.31.8",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.8.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "eeefb9c4f11210478d7fbaaa576884db5b7d6c8eebace3b7a6c664b99ce83715",
+  "sha256": "aa4891bfe682e39c6fd4c06994fffabd85540914dac67154b25304d894c02ebf",
   "size": 18903507,
   "published": "2027-01-01",
-  "notes": "Atualizacao 0.31.6: compartilhar log mostra somente desde o ultimo APP_START"
+  "notes": "Atualizacao 0.31.8: corrige VerifyError do dialogo de consulta (aplicarPendenteIndividuo)"
 }
