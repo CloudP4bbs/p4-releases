@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 388,
-  "versionName": "0.31.3",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.3.apk",
+  "versionCode": 389,
+  "versionName": "0.31.4",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.4.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "3ffe89998f1cfc29817ee18a02218e17550221da1d4c6fbf90f1577dbbae3a23",
+  "sha256": "e308809f23aa09aacad1275824bd64e362f3b2fa020ced6e4c78057bc0f0b0c2",
   "size": 18903507,
   "published": "2027-01-01",
-  "notes": "Atualizacao 0.31.3: backoff nao bloqueante (thread separada) para o gateway 7011"
+  "notes": "Atualizacao 0.31.4: corrige rotacao do log por versao"
 }
