@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 389,
-  "versionName": "0.31.4",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.4.apk",
+  "versionCode": 390,
+  "versionName": "0.31.5",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.31.5.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "e308809f23aa09aacad1275824bd64e362f3b2fa020ced6e4c78057bc0f0b0c2",
+  "sha256": "b1d0117b5aed774ad8a69d67f90b9d334a9ef90cdf74ed73719005f5366ba5f3",
   "size": 18903507,
   "published": "2027-01-01",
-  "notes": "Atualizacao 0.31.4: corrige rotacao do log por versao"
+  "notes": "Atualizacao 0.31.5: rotacao do log no append (apos storage pronto)"
 }
