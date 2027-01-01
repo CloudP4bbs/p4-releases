@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 396,
-  "versionName": "0.32.1",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.32.1.apk",
+  "versionCode": 397,
+  "versionName": "0.33.0",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.33.0.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "53eee9d83434635d5ff14d5b1f81beb66ae66998be3c14dfbdece2ecbe73bfae",
+  "sha256": "825fdcd6cb73f06e71508a5ec52541e2831cc179659ba5b5ba31e36b222848ab",
   "size": 18903507,
   "published": "2027-01-01",
-  "notes": "Atualizacao 0.32.1: corrige VerifyError do botao MAPA na abordagem"
+  "notes": "Atualizacao 0.33.0: botao LIMPAR na lista de abordagens (exclui rascunhos nao concluidos) e exclusao individual por toque longo"
 }
