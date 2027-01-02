@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 397,
-  "versionName": "0.33.0",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.33.0.apk",
+  "versionCode": 398,
+  "versionName": "0.33.1",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.33.1.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "825fdcd6cb73f06e71508a5ec52541e2831cc179659ba5b5ba31e36b222848ab",
+  "sha256": "0eb91ae0740b3112120248e4a4bfda16800860523755336e864ea8df38537a1f",
   "size": 18903507,
   "published": "2027-01-01",
-  "notes": "Atualizacao 0.33.0: botao LIMPAR na lista de abordagens (exclui rascunhos nao concluidos) e exclusao individual por toque longo"
+  "notes": "Atualizacao 0.33.1: corrige filtro de rascunhos no botao LIMPAR (enviado/concluido)"
 }
