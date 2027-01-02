@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 403,
-  "versionName": "0.33.6",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.33.6.apk",
+  "versionCode": 404,
+  "versionName": "0.33.7",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.33.7.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "d5a3b0533ad3e372f309fc3bfd231fb4ec715022bbeceeaa613d2e98f9a310bf",
+  "sha256": "d1b4f1617055c1f2d54b15b11cdd2835939f6523ada9bbdc0eea9caa0bd0dfb4",
   "size": 18903507,
   "published": "2027-01-01",
-  "notes": "Atualizacao 0.33.6: contagem de limpeza pela lista em memoria (dialogo imediato), zera contador ao recarregar, individual por numero de abordagem"
+  "notes": "Atualizacao 0.33.7: numero de abordagem com trim; limpeza imediata pela lista em memoria; contador zerado"
 }
