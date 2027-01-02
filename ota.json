@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 398,
-  "versionName": "0.33.1",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.33.1.apk",
+  "versionCode": 401,
+  "versionName": "0.33.4",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.33.4.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "0eb91ae0740b3112120248e4a4bfda16800860523755336e864ea8df38537a1f",
+  "sha256": "0e6869a15aa8401fba34a0e4068f782f2a0089256f76d51e229a8cd9ac6e2830",
   "size": 18903507,
   "published": "2027-01-01",
-  "notes": "Atualizacao 0.33.1: corrige filtro de rascunhos no botao LIMPAR (enviado/concluido)"
+  "notes": "Atualizacao 0.33.4: limpeza usa numero da abordagem para saber se foi transmitida; corrige crash do adapter ao atualizar lista"
 }
