@@ -1,11 +1,11 @@
 {
   "app": "caos-app",
-  "versionCode": 401,
-  "versionName": "0.33.4",
-  "apkUrl": "https://caos-app.surge.sh/CAOS-0.33.4.apk",
+  "versionCode": 403,
+  "versionName": "0.33.6",
+  "apkUrl": "https://caos-app.surge.sh/CAOS-0.33.6.apk",
   "apkLatestUrl": "https://caos-app.surge.sh/CAOS-app.apk",
-  "sha256": "0e6869a15aa8401fba34a0e4068f782f2a0089256f76d51e229a8cd9ac6e2830",
+  "sha256": "d5a3b0533ad3e372f309fc3bfd231fb4ec715022bbeceeaa613d2e98f9a310bf",
   "size": 18903507,
   "published": "2027-01-01",
-  "notes": "Atualizacao 0.33.4: limpeza usa numero da abordagem para saber se foi transmitida; corrige crash do adapter ao atualizar lista"
+  "notes": "Atualizacao 0.33.6: contagem de limpeza pela lista em memoria (dialogo imediato), zera contador ao recarregar, individual por numero de abordagem"
 }
